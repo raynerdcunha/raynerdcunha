@@ -32,8 +32,10 @@
 
 ## Connect
 
-<a href="mailto:rdcunha@ualberta.ca"><img src="https://img.shields.io/badge/EMAIL-rdcunha%40ualberta.ca-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email me at rdcunha@ualberta.ca"></a>
-<a href="https://www.linkedin.com/in/raynerdcunha"><img src="https://img.shields.io/badge/LINKEDIN-raynerdcunha-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
-<a href="https://discord.com/users/760515043988865064"><img src="https://img.shields.io/badge/DISCORD-raynerdcunha-0D1117?style=flat-square&logo=discord&logoColor=58A6FF" alt="Discord"></a>
-<a href="https://leetcode.com/u/raynerdcunha/"><img src="https://img.shields.io/badge/LEETCODE-raynerdcunha-0D1117?style=flat-square&logo=leetcode&logoColor=58A6FF" alt="LeetCode"></a>
-<a href="https://raynerdcunha.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-raynerdcunha-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF" alt="Portfolio"></a>
+<p align="center">
+  <a href="mailto:rdcunha@ualberta.ca"><img src="https://img.shields.io/badge/EMAIL-rdcunha%40ualberta.ca-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email me at rdcunha@ualberta.ca"></a>
+  <a href="https://www.linkedin.com/in/raynerdcunha"><img src="https://img.shields.io/badge/LINKEDIN-raynerdcunha-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
+  <a href="https://discord.com/users/760515043988865064"><img src="https://img.shields.io/badge/DISCORD-raynerdcunha-0D1117?style=flat-square&logo=discord&logoColor=58A6FF" alt="Discord"></a>
+  <a href="https://leetcode.com/u/raynerdcunha/"><img src="https://img.shields.io/badge/LEETCODE-raynerdcunha-0D1117?style=flat-square&logo=leetcode&logoColor=58A6FF" alt="LeetCode"></a>
+  <a href="https://raynerdcunha.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-raynerdcunha-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF" alt="Portfolio"></a>
+</p>
