@@ -30,7 +30,6 @@
 ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0D1117?style=flat-square&logo=googleappsscript&logoColor=58A6FF)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=58A6FF)
 ![Raspberry Pi OS](https://img.shields.io/badge/Raspberry%20Pi%20OS-0D1117?style=flat-square&logo=raspberrypi&logoColor=58A6FF)
-![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-0D1117?style=flat-square&logo=microsoftoffice&logoColor=58A6FF)
 
 ## Connect
 
