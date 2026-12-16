@@ -13,7 +13,6 @@
 ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logoColor=58A6FF)
 ![Kotlin](https://img.shields.io/badge/Kotlin-0D1117?style=flat-square&logo=kotlin&logoColor=58A6FF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=58A6FF)
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=58A6FF)
 ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=58A6FF)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=58A6FF)
 ![Bash](https://img.shields.io/badge/Bash-0D1117?style=flat-square&logo=gnubash&logoColor=58A6FF)
@@ -29,6 +28,9 @@
 ![GSAP](https://img.shields.io/badge/GSAP-0D1117?style=flat-square&logo=greensock&logoColor=58A6FF)
 ![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=58A6FF)
 ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-0D1117?style=flat-square&logo=googleappsscript&logoColor=58A6FF)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=58A6FF)
+![Raspberry Pi OS](https://img.shields.io/badge/Raspberry%20Pi%20OS-0D1117?style=flat-square&logo=raspberrypi&logoColor=58A6FF)
+![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-0D1117?style=flat-square&logo=microsoftoffice&logoColor=58A6FF)
 
 ## Connect
 
